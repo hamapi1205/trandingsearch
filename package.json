@@ -1,0 +1,14 @@
+{
+  "name": "trendbridge-ai-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node src/server.mjs",
+    "start": "node src/server.mjs",
+    "check": "node --check src/server.mjs && node --check src/lib/config.mjs && node --check src/lib/localStore.mjs && node --check src/lib/supabaseStore.mjs && node --check src/lib/store.mjs && node --check src/lib/reddit.mjs && node --check src/lib/gemini.mjs && node --check src/lib/ai.mjs && node --check src/lib/demo.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

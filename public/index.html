@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Trendbridge AI MVP</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Trendbridge</p>
+        <h1>Post Decision Board</h1>
+      </div>
+      <div class="status" id="status">Loading</div>
+    </header>
+
+    <main class="layout">
+      <section class="panel brief-panel wide">
+        <div class="section-head">
+          <div>
+            <h2>Today&apos;s Post Brief</h2>
+            <p id="briefMeta">No package selected</p>
+          </div>
+          <button class="ghost" id="copyBriefBtn" disabled>Copy brief</button>
+        </div>
+        <article id="postBrief" class="empty">Run a flow to create the first post brief.</article>
+      </section>
+
+      <section class="panel controls">
+        <div>
+          <h2>Pipeline</h2>
+          <p id="runState">Ready</p>
+        </div>
+        <div class="button-row">
+          <button id="demoRunBtn">Run demo</button>
+          <button id="redditBtn">Import Reddit</button>
+          <button class="ghost" id="seedBtn">Seed trends</button>
+        </div>
+        <div class="button-row">
+          <button id="analyzeBtn" disabled>Analyze</button>
+          <button id="packageBtn" disabled>Package</button>
+        </div>
+        <details class="debug-box">
+          <summary>Debug log</summary>
+          <pre class="log" id="log">Ready.</pre>
+        </details>
+      </section>
+
+      <section class="panel list-panel">
+        <div class="section-head">
+          <div>
+            <h2>Trends</h2>
+            <p id="trendCount">0 items</p>
+          </div>
+          <button class="ghost" id="refreshBtn">Refresh</button>
+        </div>
+        <div class="trend-list" id="trendList"></div>
+      </section>
+
+      <section class="panel detail-panel">
+        <div class="section-head">
+          <div>
+            <h2>Selected</h2>
+            <p id="selectedMeta">No trend selected</p>
+          </div>
+        </div>
+        <article id="selectedTrend" class="empty">Select a trend to inspect it.</article>
+      </section>
+
+      <section class="panel output-panel">
+        <div class="section-head">
+          <div>
+            <h2>Strategy</h2>
+            <p id="analysisMeta">No analysis yet</p>
+          </div>
+        </div>
+        <article id="analysisOutput" class="empty">Run analysis to see the scoring and angles.</article>
+      </section>
+
+      <section class="panel output-panel wide">
+        <div class="section-head">
+          <div>
+            <h2>Production Assets</h2>
+            <p id="packageMeta">No packages yet</p>
+          </div>
+        </div>
+        <article id="packageOutput" class="empty">Generate a package to get narration, captions, carousel copy, and production notes.</article>
+      </section>
+    </main>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
